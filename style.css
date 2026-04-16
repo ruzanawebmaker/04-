@@ -1,0 +1,79 @@
+/* Общие настройки */
+body {
+    background-color: #fffdf0; /* Очень светлый желтый фон */
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+}
+
+.bg-yellow {
+    background-color: #ffcc00; /* Яркий желтый */
+}
+
+/* Адаптивные шрифты (Media Queries) */
+html { font-size: 14px; }
+@media (min-width: 768px) { html { font-size: 16px; } }
+@media (min-width: 1200px) { html { font-size: 18px; } }
+
+/* Стили заголовков */
+.section-title {
+    border-left: 5px solid #ffcc00;
+    padding-left: 15px;
+    font-weight: 700;
+}
+
+/* Карточки портфолио */
+.project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(255, 204, 0, 0.3) !important;
+}
+
+.bg-light-yellow {
+    background-color: #fff9e6;
+}
+
+/* Сайдбар */
+.sidebar-card {
+    background-color: #ffcc00; /* Желтый фон сайдбара */
+    position: sticky;
+    top: 90px;
+    border: none;
+}
+
+.profile-img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 30px; /* Скругленные углы */
+    border: 6px solid #fff;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: transform 0.5s ease;
+}
+
+.profile-img:hover {
+    transform: scale(1.05) rotate(2deg);
+}
+
+.info-text p {
+    background: rgba(255, 255, 255, 0.5);
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+}
+
+/* Кнопка */
+.btn-warning {
+    background-color: #000;
+    color: #ffcc00;
+    border: none;
+}
+
+.btn-warning:hover {
+    background-color: #333;
+    color: #fff;
+}
